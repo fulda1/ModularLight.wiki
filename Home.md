@@ -1,0 +1,28 @@
+# ModularLight
+**CZ**: Modular Light je projekt modulárního osvětlení pro stavebnice jako je Merkur, Lego a podobné.  
+**EN**: Modular Light is project of light modules useful for construction sets like Merkur, Lego etc. (EN version is TBD)  
+
+***
+* Koncepce
+* Mechanická konstrukce
+* Napájení
+* Logické rozdělení
+* Hardware
+* Software
+* Protokol
+  * Elektrický standard
+  * Kódování bitu
+  * Struktura paketu
+  * Adresa
+  * Příkaz a adresa
+  * Kombinování příkazů
+  * Seznam příkazů
+  * Detail příkazů
+* Příkladové programy
+  * Modul LED s vlastním efektem
+  * Modul LED řízený protokolem
+  * Rozšířený napájecí modul – světelný efekt
+  * Rozšířený napájecí modul – nastavení (programování) adresy
+* Poznámka k mechanické konstrukci
+* Prostor pro zlepšení
+* Licence
