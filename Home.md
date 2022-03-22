@@ -23,6 +23,6 @@
   * [Modul LED řízený protokolem](https://github.com/fulda1/ModularLight/wiki/08-P%C5%99%C3%ADkladov%C3%A9-programy#modul-led-%C5%99%C3%ADzen%C3%BD-protokolem)
   * [Rozšířený napájecí modul – světelný efekt](https://github.com/fulda1/ModularLight/wiki/08-P%C5%99%C3%ADkladov%C3%A9-programy#roz%C5%A1%C3%AD%C5%99en%C3%BD-nap%C3%A1jec%C3%AD-modul--sv%C4%9Bteln%C3%BD-efekt)
   * [Rozšířený napájecí modul – nastavení (programování) adresy](https://github.com/fulda1/ModularLight/wiki/08-P%C5%99%C3%ADkladov%C3%A9-programy#roz%C5%A1%C3%AD%C5%99en%C3%BD-nap%C3%A1jec%C3%AD-modul--nastaven%C3%AD-programov%C3%A1n%C3%AD-adresy)
-* Poznámka k mechanické konstrukci
-* Prostor pro zlepšení
-* Licence
+* [Poznámka k mechanické konstrukci](https://github.com/fulda1/ModularLight/wiki/09-Pozn%C3%A1mka-k-mechanick%C3%A9-konstrukci)
+* [Prostor pro zlepšení](https://github.com/fulda1/ModularLight/wiki/10-Prostor-pro-zlep%C5%A1en%C3%AD)
+* [Licence](https://github.com/fulda1/ModularLight/wiki/11-Licence)
