@@ -18,11 +18,11 @@
   * [Kombinování příkazů](https://github.com/fulda1/ModularLight/wiki/07-Protokol#kombinov%C3%A1n%C3%AD-p%C5%99%C3%ADkaz%C5%AF)
   * [Seznam příkazů](https://github.com/fulda1/ModularLight/wiki/07-Protokol#seznam-p%C5%99%C3%ADkaz%C5%AF)
   * [Detail příkazů](https://github.com/fulda1/ModularLight/wiki/07-Protokol#detail-p%C5%99%C3%ADkaz%C5%AF)
-* Příkladové programy
-  * Modul LED s vlastním efektem
-  * Modul LED řízený protokolem
-  * Rozšířený napájecí modul – světelný efekt
-  * Rozšířený napájecí modul – nastavení (programování) adresy
+* [Příkladové programy](https://github.com/fulda1/ModularLight/wiki/08-P%C5%99%C3%ADkladov%C3%A9-programy)
+  * [Modul LED s vlastním efektem](https://github.com/fulda1/ModularLight/wiki/08-P%C5%99%C3%ADkladov%C3%A9-programy#modul-led-s-vlastn%C3%ADm-efektem)
+  * [Modul LED řízený protokolem](https://github.com/fulda1/ModularLight/wiki/08-P%C5%99%C3%ADkladov%C3%A9-programy#modul-led-%C5%99%C3%ADzen%C3%BD-protokolem)
+  * [Rozšířený napájecí modul – světelný efekt](https://github.com/fulda1/ModularLight/wiki/08-P%C5%99%C3%ADkladov%C3%A9-programy#roz%C5%A1%C3%AD%C5%99en%C3%BD-nap%C3%A1jec%C3%AD-modul--sv%C4%9Bteln%C3%BD-efekt)
+  * [Rozšířený napájecí modul – nastavení (programování) adresy](https://github.com/fulda1/ModularLight/wiki/08-P%C5%99%C3%ADkladov%C3%A9-programy#roz%C5%A1%C3%AD%C5%99en%C3%BD-nap%C3%A1jec%C3%AD-modul--nastaven%C3%AD-programov%C3%A1n%C3%AD-adresy)
 * Poznámka k mechanické konstrukci
 * Prostor pro zlepšení
 * Licence
