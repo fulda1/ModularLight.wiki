@@ -1,0 +1,1 @@
+Vzhledem k tomu, že se jedná o hračku, je dobré pracovat s malým napětím. V současné době je populární v oblasti napájení spoléhat na USB nabíječky. Díky mobilním telefonům je jich na trhu dostatečné množství v různých variantách. A také celá řada různých power-bank řeší případy, kdy potřebujeme zařízení napájet z baterií. Pro napájení tedy použijeme jednoduše USB konektor.
