@@ -8,7 +8,7 @@
 * [Napájení](https://github.com/fulda1/ModularLight/wiki/30-Nap%C3%A1jen%C3%AD)
 * [Logické rozdělení](https://github.com/fulda1/ModularLight/wiki/04-Logick%C3%A9-rozd%C4%9Blen%C3%AD)
 * [Hardware](https://github.com/fulda1/ModularLight/wiki/05-Hardware)
-* Software
+* [Software](https://github.com/fulda1/ModularLight/wiki/06-Software)
 * Protokol
   * Elektrický standard
   * Kódování bitu
