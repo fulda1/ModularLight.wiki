@@ -9,15 +9,15 @@
 * [Logické rozdělení](https://github.com/fulda1/ModularLight/wiki/04-Logick%C3%A9-rozd%C4%9Blen%C3%AD)
 * [Hardware](https://github.com/fulda1/ModularLight/wiki/05-Hardware)
 * [Software](https://github.com/fulda1/ModularLight/wiki/06-Software)
-* Protokol
-  * Elektrický standard
-  * Kódování bitu
-  * Struktura paketu
-  * Adresa
-  * Příkaz a adresa
-  * Kombinování příkazů
-  * Seznam příkazů
-  * Detail příkazů
+* [Protokol](https://github.com/fulda1/ModularLight/wiki/07-Protokol)
+  * [Elektrický standard](https://github.com/fulda1/ModularLight/wiki/07-Protokol#elektrick%C3%BD-standard)
+  * [Kódování bitu](https://github.com/fulda1/ModularLight/wiki/07-Protokol#k%C3%B3dov%C3%A1n%C3%AD-bitu)
+  * [Struktura paketu](https://github.com/fulda1/ModularLight/wiki/07-Protokol#struktura-paketu)
+  * [Adresa](https://github.com/fulda1/ModularLight/wiki/07-Protokol#adresa)
+  * [Příkaz a adresa](https://github.com/fulda1/ModularLight/wiki/07-Protokol#p%C5%99%C3%ADkaz-a-adresa)
+  * [Kombinování příkazů](https://github.com/fulda1/ModularLight/wiki/07-Protokol#kombinov%C3%A1n%C3%AD-p%C5%99%C3%ADkaz%C5%AF)
+  * [Seznam příkazů](https://github.com/fulda1/ModularLight/wiki/07-Protokol#seznam-p%C5%99%C3%ADkaz%C5%AF)
+  * [Detail příkazů](https://github.com/fulda1/ModularLight/wiki/07-Protokol#detail-p%C5%99%C3%ADkaz%C5%AF)
 * Příkladové programy
   * Modul LED s vlastním efektem
   * Modul LED řízený protokolem
