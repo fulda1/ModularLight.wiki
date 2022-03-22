@@ -4,7 +4,7 @@
 
 ***
 * [Koncepce](https://github.com/fulda1/ModularLight/wiki/Koncepce)
-* Mechanická konstrukce
+* [Mechanická konstrukce](https://github.com/fulda1/ModularLight/wiki/Mechanick%C3%A1-konstrukce)
 * Napájení
 * Logické rozdělení
 * Hardware
