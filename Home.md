@@ -3,7 +3,7 @@
 **EN**: Modular Light is project of light modules useful for construction sets like Merkur, Lego etc. (EN version is TBD)  
 
 ***
-* Koncepce
+* [Koncepce](https://github.com/fulda1/ModularLight/wiki/Koncepce)
 * Mechanická konstrukce
 * Napájení
 * Logické rozdělení
